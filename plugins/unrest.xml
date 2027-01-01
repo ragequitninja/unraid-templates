@@ -31,7 +31,9 @@ so you can also open it on any computer with Restic alone.
   </Overview>
   <Category>Backup: Tools:Utilities</Category>
   <Icon>https://raw.githubusercontent.com/ragequitninja/unrest/main/plugin/images/icon.png</Icon>
-  <ReadMe>https://raw.githubusercontent.com/ragequitninja/unrest/main/docs/README.md</ReadMe>
+  <ReadMe>https://github.com/ragequitninja/unrest#readme</ReadMe>
+  <License>GPL-2.0-or-later</License>
+  <ExtraSearchTerms>restic backup restore appdata vm flash s3 sftp</ExtraSearchTerms>
   <Screenshot>https://raw.githubusercontent.com/ragequitninja/unrest/main/docs/images/overview.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/ragequitninja/unrest/main/docs/images/backups.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/ragequitninja/unrest/main/docs/images/destinations.png</Screenshot>
